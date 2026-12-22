@@ -5,3 +5,5 @@ bin/
 obj/
 *.user
 *.suo
+appsettings.Local.json
+appsettings.*.local.json
