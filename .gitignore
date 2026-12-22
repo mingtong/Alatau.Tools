@@ -7,3 +7,10 @@ obj/
 *.suo
 appsettings.Local.json
 appsettings.*.local.json
+*.der
+*.crt
+*.cer
+*.pem
+*.pfx
+*.p12
+*.key
